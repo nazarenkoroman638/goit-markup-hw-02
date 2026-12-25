@@ -1,0 +1,12 @@
+.team {
+  background-color: #f4f4fd;
+}
+
+.member {
+  background-color: #ffffff;
+}
+
+.member .card-title,
+.position {
+  text-align: center;
+}

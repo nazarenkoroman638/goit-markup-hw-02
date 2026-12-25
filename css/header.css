@@ -1,0 +1,21 @@
+.menu-link {
+  color: #2e2f42;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.contacts {
+  font-style: normal;
+}
+
+.contact-link {
+  color: #434455;
+  text-decoration: none;
+}
+
+.menu-link:hover,
+.menu-link:focus,
+.contact-link:hover,
+.contact-link:focus {
+  color: #404bbf;
+}
