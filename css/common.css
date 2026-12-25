@@ -1,4 +1,4 @@
-.page {
+body {
   font-family: 'Roboto', sans-serif;
   font-size: 16px;
   line-height: 1.5;
@@ -7,7 +7,7 @@
   background-color: #ffffff;
 }
 
-.list {
+ul {
   list-style: none;
 }
 
@@ -15,7 +15,7 @@
   font-family: 'Raleway', sans-serif;
   font-weight: 700;
   font-size: 18px;
-  line-height: 1.17;
+  line-height: 1.33;
   letter-spacing: 0.03em;
   text-transform: uppercase;
   text-decoration: none;
